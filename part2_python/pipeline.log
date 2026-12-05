@@ -99,3 +99,48 @@ WARNING:Total 17 duplicate rows has been removed
 WARNING:Total 11 rows has been changed due to imputing faulty outlier values
 INFO:Exported 48187 rows and 12 columns
 INFO:Exported 48187 rows and 12 columns
+ERROR:No such comm target registered: jupyter.widget.control
+WARNING:No such comm: 5cd7464e-6606-4dad-97e8-d85bd3239ea2
+DEBUG:Current comms: []
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 48146 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 11 rows has been changed due to imputing faulty outlier values
+INFO:Exported 48187 rows and 12 columns
+INFO:File loaded successfully. It contains 48187 rows and 12 columns. This is before feature engineering
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>}
+INFO:Data contains 48187 rows and 18 columns. This is after time feature creation
+INFO:Data contains 48187 rows and 106 columns. This is after Weather feature creation
+INFO:Data contains 48187 rows and 129 columns. This is after Weather feature creation
+INFO:Data contains 48187 rows and 140 columns. This is after Weather feature creation
+INFO:Data contains 48187 rows and 151 columns. This is after Weather feature creation
+INFO:File loaded successfully. It contains 48187 rows and 12 columns. This is before feature engineering
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>}
+INFO:Data contains 48187 rows and 18 columns. This is after time feature creation
+INFO:Data contains 48187 rows and 30 columns. This is after Weather feature creation
+INFO:File loaded successfully. It contains 48187 rows and 12 columns. This is before feature engineering
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>}
+INFO:Data contains 48187 rows and 18 columns. This is after time feature creation
+INFO:Data contains 48187 rows and 30 columns. This is after Weather feature creation
+INFO:File loaded successfully. It contains 48187 rows and 12 columns. This is before feature engineering
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>}
+INFO:Data contains 48187 rows and 18 columns. This is after time feature creation
+INFO:Data contains 48187 rows and 30 columns. This is after weather feature creation
+INFO:Data contains 48187 rows and 33 columns. This is after numerical feature creation
+DEBUG:traffic volume Q1, median and Q3 cutoff values are 1192.5 , 3379.0 and 4933.0
+DEBUG:traffic volume Q1, median and Q3 cutoff values are 1192.5 , 3379.0 and 4933.0
+DEBUG:traffic volume Q1, median and Q3 cutoff values are 1192.5 , 3379.0 and 4933.0
+INFO:Data contains 48187 rows and 34 columns. This is after Congestion feature creation
+INFO:File loaded successfully. It contains 48187 rows and 12 columns. This is before feature engineering
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>}
+INFO:Data contains 48187 rows and 12 columns. This is before time feature creation
+INFO:Data contains 48187 rows and 18 columns. This is after time feature creation
+INFO:Data contains 48187 rows and 18 columns. This is before weather feature creation
+INFO:Data contains 48187 rows and 30 columns. This is after weather feature creation
+INFO:Data contains 48187 rows and 30 columns. This is before numerical feature creation
+INFO:Data contains 48187 rows and 33 columns. This is after numerical feature creation
+INFO:Data contains 48187 rows and 33 columns. This is before Congestion feature creation
+INFO:Data contains 48187 rows and 34 columns. This is after Congestion feature creation
+INFO:Exported 48187 rows and 34 columns
