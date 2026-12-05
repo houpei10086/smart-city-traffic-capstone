@@ -1,0 +1,101 @@
+ERROR:Cannot find the raw data file under the same directory. Please check
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_34236\2513337558.py", line 2, in <module>
+    data1= pd.read_csv('Metro_Interstate_Traffic_Volum.csv')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volum.csv'
+INFO:File loaded successfully
+INFO:File loaded successfully
+INFO:File loaded successfully
+INFO:File loaded successfully
+INFO:File loaded successfully
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+INFO:No row has been changed
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total snp.int64(1730)ows has been changed due to standardizing categorical values
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total dnp.int64(1730)ows has been changed due to standardizing categorical values
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+INFO:No row has been changed
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+INFO:No row has been changed
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]
+WARNING:Total 17 duplicated rows has been removed
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+INFO:No changed in date_time dtype
+INFO:No change in date_time dtype
+WARNING:date_time field dtype has been changed from datetime64[us] to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 10 rows has been changed due to imputing faulty outlier values
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 10 rows has been changed due to imputing faulty outlier values
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 11 rows has been changed due to imputing faulty outlier values
+INFO:No row has been changed
+ERROR:No such comm target registered: jupyter.widget.control
+WARNING:No such comm: bab10ea2-b93e-4479-a364-afcd1ddf7215
+DEBUG:Current comms: []
+ERROR:No such comm target registered: jupyter.widget.control
+WARNING:No such comm: c3256db5-21ca-49e5-a846-2055eecb4f57
+DEBUG:Current comms: []
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 1730 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 11 rows has been changed due to imputing faulty outlier values
+ERROR:No such comm target registered: jupyter.widget.control
+WARNING:No such comm: 0675532f-1a36-4dec-86b9-9a0606c59c1e
+DEBUG:Current comms: []
+INFO:Exported 48187 rows and 12 columns
+INFO:Exported 48187 rows and 12 columns
+INFO:File loaded successfully. It contains 48204 rows and 9 columns
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64')}
+WARNING:Total 48146 rows has been changed due to standardizing categorical values
+WARNING:date_time field dtype has been changed from str to datetime64[us]. Columns "year", "month", "year_month_str" added
+WARNING:Total 17 duplicate rows has been removed
+WARNING:Total 11 rows has been changed due to imputing faulty outlier values
+INFO:Exported 48187 rows and 12 columns
+INFO:Exported 48187 rows and 12 columns
