@@ -1,0 +1,170 @@
+2026-12-06 16:44:24 | ERROR    | __main__ | Cannot find the raw data file under the same directory. Please check
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_35436\3905770637.py", line 5, in loaddata
+    df_data= pd.read_csv('Metro_Interstate_Traffic_Volume_added_feature.csv')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume_added_feature.csv'
+2026-12-06 17:02:18 | ERROR    | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-06 17:02:18 | WARNING  | Comm | No such comm: 3cd91da7-ae94-4263-912f-c864865cf4ae
+2026-12-06 17:04:01 | ERROR    | __main__ | Cannot find the raw data file under the same directory. Please check
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_35436\2138853100.py", line 3, in <module>
+    df_data= pd.read_csv('Metro_Interstate_Traffic_Volume_added_feature.csv')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'Metro_Interstate_Traffic_Volume_added_feature.csv'
+2026-12-06 17:05:19 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:18:07 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:20:57 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:23:23 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:25:58 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:26:21 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:31:17 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:32:09 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:33:02 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:41:09 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 17:43:58 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:10:50 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:11:00 | INFO     | __main__ | User entered a
+2026-12-06 18:11:00 | INFO     | __main__ | Command A has been invoked
+2026-12-06 18:11:18 | INFO     | __main__ | User inputted DateTime a
+2026-12-06 18:11:18 | ERROR    | __main__ | IndexError: DateTime entered is not found, possibly due to empty input, malformed datetime, or missing record in raw data
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_35436\3426929439.py", line 8, in queryTrafficOfDatetime
+    traffic_of_datetime = df_data.loc[df_data["date_time"] == DateTime, "traffic_volume"].iloc[0]
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\core\indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\core\indexing.py", line 2432, in _getitem_axis
+    self._validate_integer(key, axis)
+  File "D:\Anaconda3\Lib\site-packages\pandas\core\indexing.py", line 2365, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
+2026-12-06 18:12:01 | INFO     | __main__ | User inputted DateTime 2012-10-02 09:00:00
+2026-12-06 18:12:29 | INFO     | __main__ | User entered q
+2026-12-06 18:16:02 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:16:09 | INFO     | __main__ | User entered a
+2026-12-06 18:16:09 | INFO     | __main__ | Command A has been invoked
+2026-12-06 18:16:12 | INFO     | __main__ | User inputted DateTime 
+2026-12-06 18:16:12 | ERROR    | __main__ | IndexError: DateTime entered is not found, possibly due to empty input, malformed datetime, or missing record in raw data
+2026-12-06 18:16:32 | INFO     | __main__ | User inputted DateTime 2012-10-02 09:00:00
+2026-12-06 18:16:35 | INFO     | __main__ | User entered q
+2026-12-06 18:16:35 | INFO     | __main__ | User entered q, quit application
+2026-12-06 18:24:33 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:24:35 | INFO     | __main__ | User entered b
+2026-12-06 18:24:35 | INFO     | __main__ | Command B has been invoked
+2026-12-06 18:25:08 | INFO     | __main__ | User entered q
+2026-12-06 18:25:40 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:25:43 | INFO     | __main__ | User entered q
+2026-12-06 18:25:43 | INFO     | __main__ | Quit application
+2026-12-06 18:25:59 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:26:02 | INFO     | __main__ | User entered b
+2026-12-06 18:26:02 | INFO     | __main__ | Command B has been invoked
+2026-12-06 18:26:04 | INFO     | __main__ | User entered q
+2026-12-06 18:26:04 | INFO     | __main__ | Quit application
+2026-12-06 18:32:23 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 18:32:25 | INFO     | __main__ | User entered b
+2026-12-06 18:32:25 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:13:18 | INFO     | __main__ | User entered q
+2026-12-06 19:13:18 | INFO     | __main__ | Quit application
+2026-12-06 19:13:20 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:13:38 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:13:43 | INFO     | __main__ | User entered b
+2026-12-06 19:13:43 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:13:51 | ERROR    | __main__ | ValueError: Enter an integer value
+2026-12-06 19:13:57 | ERROR    | __main__ | ValueError: Enter an integer value
+2026-12-06 19:14:02 | INFO     | __main__ | User requested to see top 45 hour traffic
+2026-12-06 19:15:48 | INFO     | __main__ | User entered q
+2026-12-06 19:15:48 | INFO     | __main__ | Quit application
+2026-12-06 19:15:50 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:15:53 | INFO     | __main__ | User entered b
+2026-12-06 19:15:53 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:16:27 | INFO     | __main__ | User requested to see top 44 hour traffic
+2026-12-06 19:16:31 | INFO     | __main__ | User entered q
+2026-12-06 19:16:31 | INFO     | __main__ | Quit application
+2026-12-06 19:19:52 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:19:54 | INFO     | __main__ | User entered b
+2026-12-06 19:19:54 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:20:02 | ERROR    | __main__ | ValueError: invalid literal for int() with base 10: 'as'
+2026-12-06 19:20:26 | ERROR    | __main__ | ValueError: invalid literal for int() with base 10: '3.4'
+2026-12-06 19:20:30 | INFO     | __main__ | User requested to see top 44 hour traffic
+2026-12-06 19:20:37 | INFO     | __main__ | User entered q
+2026-12-06 19:20:37 | INFO     | __main__ | Quit application
+2026-12-06 19:27:11 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:27:13 | INFO     | __main__ | User entered b
+2026-12-06 19:27:13 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:27:15 | ERROR    | __main__ | ValueError: invalid literal for int() with base 10: 'asd'
+2026-12-06 19:27:18 | ERROR    | __main__ | ValueError: The number of hours is not between 1 and 24
+2026-12-06 19:27:38 | INFO     | __main__ | User requested to see top 2 hour traffic
+2026-12-06 19:27:41 | INFO     | __main__ | User entered q
+2026-12-06 19:27:41 | INFO     | __main__ | Quit application
+2026-12-06 19:35:24 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:35:26 | INFO     | __main__ | User entered b
+2026-12-06 19:35:26 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:35:30 | INFO     | __main__ | User requested to see top 5 hours traffic
+2026-12-06 19:36:52 | INFO     | __main__ | User entered b
+2026-12-06 19:36:52 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:36:56 | INFO     | __main__ | User requested to see top 5 hours traffic
+2026-12-06 19:37:02 | INFO     | __main__ | User entered q
+2026-12-06 19:37:02 | INFO     | __main__ | Quit application
+2026-12-06 19:37:07 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:37:09 | INFO     | __main__ | User entered b
+2026-12-06 19:37:09 | INFO     | __main__ | Command B has been invoked
+2026-12-06 19:37:13 | INFO     | __main__ | User requested to see top 4 hours traffic
+2026-12-06 19:37:28 | INFO     | __main__ | User entered q
+2026-12-06 19:37:28 | INFO     | __main__ | Quit application
+2026-12-06 19:43:57 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:44:00 | INFO     | __main__ | User entered c
+2026-12-06 19:44:00 | INFO     | __main__ | Command C has been invoked
+2026-12-06 19:44:51 | INFO     | __main__ | User entered q
+2026-12-06 19:44:51 | INFO     | __main__ | Quit application
+2026-12-06 19:44:54 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:44:57 | INFO     | __main__ | User entered c
+2026-12-06 19:44:57 | INFO     | __main__ | Command C has been invoked
+2026-12-06 19:45:06 | INFO     | __main__ | User entered q
+2026-12-06 19:45:06 | INFO     | __main__ | Quit application
+2026-12-06 19:54:48 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:54:51 | INFO     | __main__ | User entered c
+2026-12-06 19:54:51 | INFO     | __main__ | Command C has been invoked
+2026-12-06 19:55:31 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-06 19:55:34 | INFO     | __main__ | User entered c
+2026-12-06 19:55:34 | INFO     | __main__ | Command C has been invoked
+2026-12-06 19:56:20 | INFO     | __main__ | User entered c
+2026-12-06 19:56:20 | INFO     | __main__ | Command C has been invoked
+2026-12-06 19:56:34 | INFO     | __main__ | User entered a
+2026-12-06 19:56:34 | INFO     | __main__ | Command A has been invoked
+2026-12-06 19:56:38 | INFO     | __main__ | User inputted DateTime ss
+2026-12-06 19:56:38 | ERROR    | __main__ | IndexError: DateTime entered is not found, possibly due to empty input, malformed datetime, or missing record in raw data
+2026-12-06 19:56:48 | INFO     | __main__ | User inputted DateTime 2012-10-02 09:00:00
+2026-12-06 19:57:11 | INFO     | __main__ | User entered q
+2026-12-06 19:57:11 | INFO     | __main__ | Quit application
