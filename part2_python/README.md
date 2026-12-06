@@ -57,4 +57,4 @@ Execute feature_engineering.ipynb in Jupyter Notebook. After that, a new file "M
 Execute visualizations.ipynb in Jupyter Notebook. Plot images will be saved under "part2_python/figures/". log is written in visualizations.log  
 
 **Task4**  
-Copy the dataset file "Metro_Interstate_Traffic_Volume_added_feature.csv" into "part2_python/figures/" folder. Run "Mini_Traffic_Analytics_Application.ipynb" in Jupyter Notebook. log is written in cli_app.log
+Copy the dataset file "Metro_Interstate_Traffic_Volume_added_feature.csv" into "part2_python/cli_app/" folder. Run "Mini_Traffic_Analytics_Application.ipynb" in Jupyter Notebook. log is written in cli_app.log
