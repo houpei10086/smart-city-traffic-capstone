@@ -144,3 +144,18 @@ INFO:Data contains 48187 rows and 33 columns. This is after numerical feature cr
 INFO:Data contains 48187 rows and 33 columns. This is before Congestion feature creation
 INFO:Data contains 48187 rows and 34 columns. This is after Congestion feature creation
 INFO:Exported 48187 rows and 34 columns
+ERROR:No such comm target registered: jupyter.widget.control
+WARNING:No such comm: ea9b1b20-5560-4421-8e54-d00855a2c06e
+INFO:File loaded successfully. It contains 48187 rows and 34 columns.
+INFO:DataFrame schema: {'holiday': <StringDtype(na_value=nan)>, 'temp': dtype('float64'), 'rain_1h': dtype('float64'), 'snow_1h': dtype('float64'), 'clouds_all': dtype('int64'), 'weather_main': <StringDtype(na_value=nan)>, 'weather_description': <StringDtype(na_value=nan)>, 'date_time': <StringDtype(na_value=nan)>, 'traffic_volume': dtype('int64'), 'year': dtype('int64'), 'month': dtype('int64'), 'year_month_str': <StringDtype(na_value=nan)>, 'hour': dtype('int64'), 'hour_sin': dtype('float64'), 'day_num': dtype('int64'), 'day_name': <StringDtype(na_value=nan)>, 'day_num_sin': dtype('float64'), 'is_weekend_int': dtype('int64'), 'weather_main_Clear': dtype('int64'), 'weather_main_Clouds': dtype('int64'), 'weather_main_Drizzle': dtype('int64'), 'weather_main_Fog': dtype('int64'), 'weather_main_Haze': dtype('int64'), 'weather_main_Mist': dtype('int64'), 'weather_main_Rain': dtype('int64'), 'weather_main_Smoke': dtype('int64'), 'weather_main_Snow': dtype('int64'), 'weather_main_Squall': dtype('int64'), 'weather_main_Thunderstorm': dtype('int64'), 'good_weather': dtype('int64'), 'temp_normalized': dtype('float64'), 'rain_1h_scaled': dtype('float64'), 'snow_1h_scaled': dtype('float64'), 'Congestion': <StringDtype(na_value=nan)>}
+INFO:plt file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part2_python\figures
+INFO:hourly_traffic_volume.png file successfully saved to C
+INFO:hourly_traffic_volume.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part2_python\figures
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+INFO:daytype_traffic_volume.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part2_python\figures
+INFO:traffic_volume_by_weather.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part2_python\figures
