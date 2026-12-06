@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[12]:
+# In[30]:
 
 
 import logging
@@ -10,13 +10,22 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+logging.basicConfig(
+    format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+    handlers=[
+        logging.FileHandler("visualizations.log", encoding="utf-8"),
+        logging.StreamHandler()
+    ],
+    force=True,
+    level=logging.INFO
+)
 logger = logging.getLogger(__name__)
-logging.basicConfig(filename='pipeline.log', format='%(levelname)s:%(message)s', encoding='utf-8', level=logging.INFO)
 
 
 # **Instruction: Make sure the raw data file "Metro_Interstate_Traffic_Volume_added_feature.csv" is under the same directory as this script**
 
-# In[2]:
+# In[31]:
 
 
 try:
@@ -29,13 +38,13 @@ else:
     logger.info('File loaded successfully. It contains %s rows and %s columns.', num_rows, num_cols)
 
 
-# In[3]:
+# In[32]:
 
 
 logger.info("DataFrame schema: %s", df_data.dtypes.to_dict())
 
 
-# In[11]:
+# In[33]:
 
 
 #Traffic demand by hour
@@ -63,7 +72,7 @@ else:
     logger.info("hourly_traffic_volume.png file successfully saved to %s", output_dir)
 
 
-# In[16]:
+# In[34]:
 
 
 #Weekday vs. weekend traffic
@@ -103,7 +112,7 @@ else:
     logger.info("daytype_traffic_volume.png file successfully saved to %s", output_dir)
 
 
-# In[23]:
+# In[35]:
 
 
 #Traffic and weather relationships

@@ -1,19 +1,28 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[58]:
+# In[66]:
 
 
 import logging
 import numpy as np
 import pandas as pd
+logging.basicConfig(
+    format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+    handlers=[
+        logging.FileHandler("feature_engineering.log", encoding="utf-8"),
+        logging.StreamHandler()
+    ],
+    force=True,
+    level=logging.INFO
+)
 logger = logging.getLogger(__name__)
-logging.basicConfig(filename='pipeline.log', format='%(levelname)s:%(message)s', encoding='utf-8', level=logging.INFO)
 
 
 # **Instruction: Make sure the raw data file "Metro_Interstate_Traffic_Volume_cleaned.csv" is under the same directory as this script**
 
-# In[59]:
+# In[67]:
 
 
 try:
@@ -26,7 +35,7 @@ else:
     logger.info('File loaded successfully. It contains %s rows and %s columns. This is before feature engineering', num_rows, num_cols)
 
 
-# In[60]:
+# In[68]:
 
 
 logger.info("DataFrame schema: %s", df_data.dtypes.to_dict())
@@ -34,7 +43,7 @@ logger.info("DataFrame schema: %s", df_data.dtypes.to_dict())
 
 # **Time Features**
 
-# In[61]:
+# In[69]:
 
 
 num_rows = df_data.shape[0]
@@ -67,7 +76,7 @@ logger.info('Data contains %s rows and %s columns. This is after time feature cr
 
 # **Weather Features**
 
-# In[62]:
+# In[70]:
 
 
 #Encode relevant categorical weather variables
@@ -96,7 +105,7 @@ logger.info('Data contains %s rows and %s columns. This is after weather feature
 
 # **Numerical Features**
 
-# In[63]:
+# In[71]:
 
 
 #Create normalised/scaled versions of at least two continuous variables.
@@ -129,7 +138,7 @@ logger.info('Data contains %s rows and %s columns. This is after numerical featu
 
 # **Traffic Target**
 
-# In[64]:
+# In[72]:
 
 
 #Create a data-driven congestion category based on traffic volume
@@ -162,7 +171,7 @@ num_cols = df_data.shape[1]
 logger.info('Data contains %s rows and %s columns. This is after Congestion feature creation', num_rows, num_cols)
 
 
-# In[65]:
+# In[73]:
 
 
 #Save data to csv

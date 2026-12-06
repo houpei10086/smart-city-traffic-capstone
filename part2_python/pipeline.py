@@ -1,22 +1,31 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[92]:
+# In[145]:
 
 
 import logging
 import os
 import numpy as np
 import pandas as pd
+logging.basicConfig(
+    format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
+    datefmt="%Y-%m-%d %H:%M:%S",
+    handlers=[
+        logging.FileHandler("pipeline.log", encoding="utf-8"),
+        logging.StreamHandler()
+    ],
+    force=True,
+    level=logging.INFO
+)
 logger = logging.getLogger(__name__)
-logging.basicConfig(filename='pipeline.log', format='%(levelname)s:%(message)s', encoding='utf-8', level=logging.DEBUG)
 
 
-# Instruction: Make sure the raw data file "Metro_Interstate_Traffic_Volume.csv" is under the same directory as this script
+# **Instruction: Make sure the raw data file "Metro_Interstate_Traffic_Volume.csv" is under the same directory as this script**
 
 # **Part1: Load the csv file**
 
-# In[93]:
+# In[146]:
 
 
 try:
@@ -31,7 +40,7 @@ else:
 
 # **Part2: Validate the data schema**
 
-# In[94]:
+# In[147]:
 
 
 logger.info("DataFrame schema: %s", df_data.dtypes.to_dict())
@@ -39,7 +48,7 @@ logger.info("DataFrame schema: %s", df_data.dtypes.to_dict())
 
 # **Part3: Clean the data**
 
-# In[95]:
+# In[148]:
 
 
 #Standardise inconsistent categorical values
@@ -57,7 +66,7 @@ else:
     logger.info("No row has been changed")
 
 
-# In[96]:
+# In[149]:
 
 
 #Parse and validate date/time fields
@@ -70,7 +79,7 @@ df_data["year_month_str"] = df_data["date_time"].dt.strftime("%Y-%m")
 logger.warning("date_time field dtype has been changed from %s to %s. Columns \"year\", \"month\", \"year_month_str\" added", df_before["date_time"].dtype, df_data["date_time"].dtype)
 
 
-# In[97]:
+# In[150]:
 
 
 #Identify and remove duplicate rows
@@ -86,7 +95,7 @@ else:
     logger.info("No row has been changed")
 
 
-# In[98]:
+# In[151]:
 
 
 #Detect and handle outliers or impossible values
@@ -115,7 +124,7 @@ else:
     logger.info("No row has been changed")
 
 
-# In[100]:
+# In[152]:
 
 
 #Save data to csv
