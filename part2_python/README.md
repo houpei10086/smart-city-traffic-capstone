@@ -28,6 +28,7 @@ part2_python/
 ├── Metro_Interstate_Traffic_Volume.csv              # raw data
 ├── Metro_Interstate_Traffic_Volume_cleaned.csv              # dataset generated after task 1
 ├── Metro_Interstate_Traffic_Volume_added_feature.csv              # dataset generated after task 2
+├── Part 2 short summary.docx              # Part 2 summary
 └── README.md                     # Project documentation
 ```
 
