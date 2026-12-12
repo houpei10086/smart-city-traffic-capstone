@@ -1,0 +1,218 @@
+2026-12-12 15:06:31 | ERROR    | __main__ | Cannot find the raw data file under the folder_path. Please check
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_3892\4079328200.py", line 6, in <module>
+    df = pd.read_csv(file_path)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '..\\part3_machine_learning\\Metro_Interstate_Traffic_Volume_added_feature.csv'
+2026-12-12 15:10:17 | ERROR    | __main__ | Cannot find the raw data file under the folder_path. Please check
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Temp\ipykernel_3892\83531809.py", line 2, in <module>
+    df = pd.read_csv("../part3_machine_learning/Metro_Interstate_Traffic_Volume_added_feature.csv")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 1866, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 423, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2721, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\parsers\readers.py", line 2988, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "D:\Anaconda3\Lib\site-packages\pandas\io\common.py", line 948, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../part3_machine_learning/Metro_Interstate_Traffic_Volume_added_feature.csv'
+2026-12-12 15:12:38 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns. This is before feature engineering
+2026-12-12 15:45:07 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-12 16:32:42 | ERROR    | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-12 16:32:42 | WARNING  | Comm | No such comm: 674c23f4-8395-4bae-bf8c-0651bd9c8093
+2026-12-12 17:35:25 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 17:37:27 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 17:39:35 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 17:44:39 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 17:44:44 | INFO     | __main__ | confusion_matrix of logistic regression is [[1303  123  114  828]
+ [ 658  618  459  724]
+ [ 392  453  684  881]
+ [ 767  292  192 1150]]
+2026-12-12 17:44:44 | INFO     | __main__ | classification_report of logistic regression is               precision    recall  f1-score   support
+
+           0       0.42      0.55      0.47      2368
+           1       0.42      0.25      0.31      2459
+           2       0.47      0.28      0.35      2410
+           3       0.32      0.48      0.38      2401
+
+    accuracy                           0.39      9638
+   macro avg       0.41      0.39      0.38      9638
+weighted avg       0.41      0.39      0.38      9638
+
+2026-12-12 17:46:53 | INFO     | __main__ | confusion_matrix of logistic regression is 
+[[1303  123  114  828]
+ [ 658  618  459  724]
+ [ 392  453  684  881]
+ [ 767  292  192 1150]]
+2026-12-12 17:46:53 | INFO     | __main__ | classification_report of logistic regression is 
+              precision    recall  f1-score   support
+
+           0       0.42      0.55      0.47      2368
+           1       0.42      0.25      0.31      2459
+           2       0.47      0.28      0.35      2410
+           3       0.32      0.48      0.38      2401
+
+    accuracy                           0.39      9638
+   macro avg       0.41      0.39      0.38      9638
+weighted avg       0.41      0.39      0.38      9638
+
+2026-12-12 17:49:55 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-12 17:49:56 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-12 17:50:02 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-12 17:50:12 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 17:50:17 | INFO     | __main__ | confusion_matrix of logistic regression is 
+[[8534    0]
+ [   0 1104]]
+2026-12-12 17:50:17 | INFO     | __main__ | classification_report of logistic regression is 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      8534
+           1       1.00      1.00      1.00      1104
+
+    accuracy                           1.00      9638
+   macro avg       1.00      1.00      1.00      9638
+weighted avg       1.00      1.00      1.00      9638
+
+2026-12-12 18:07:18 | INFO     | __main__ | confusion_matrix of logistic regression is 
+[[8534    0]
+ [   0 1104]]
+2026-12-12 18:07:18 | INFO     | __main__ | classification_report of logistic regression is 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      8534
+           1       1.00      1.00      1.00      1104
+
+    accuracy                           1.00      9638
+   macro avg       1.00      1.00      1.00      9638
+weighted avg       1.00      1.00      1.00      9638
+
+2026-12-12 18:07:18 | INFO     | __main__ | roc_auc_score of logistic regression is 
+1.0
+2026-12-12 18:23:51 | INFO     | __main__ | random forest model is saved
+2026-12-12 18:26:40 | INFO     | __main__ | random forest model is saved
+2026-12-12 18:26:42 | INFO     | __main__ | confusion_matrix of random forest is 
+[[8534    0]
+ [   0 1104]]
+2026-12-12 18:26:42 | INFO     | __main__ | classification_report of random forest is 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      8534
+           1       1.00      1.00      1.00      1104
+
+    accuracy                           1.00      9638
+   macro avg       1.00      1.00      1.00      9638
+weighted avg       1.00      1.00      1.00      9638
+
+2026-12-12 18:26:42 | INFO     | __main__ | roc_auc_score of random forest is 
+1.0
+2026-12-12 18:35:06 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-12 18:35:06 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-12 18:35:06 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-12 18:35:06 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-12 18:35:06 | INFO     | __main__ | logistic regression model is saved
+2026-12-12 18:35:06 | INFO     | __main__ | confusion_matrix of logistic regression is 
+[[8534    0]
+ [   0 1104]]
+2026-12-12 18:35:07 | INFO     | __main__ | classification_report of logistic regression is 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      8534
+           1       1.00      1.00      1.00      1104
+
+    accuracy                           1.00      9638
+   macro avg       1.00      1.00      1.00      9638
+weighted avg       1.00      1.00      1.00      9638
+
+2026-12-12 18:35:07 | INFO     | __main__ | roc_auc_score of logistic regression is 
+1.0
+2026-12-12 18:35:08 | INFO     | __main__ | random forest model is saved
+2026-12-12 18:35:08 | INFO     | __main__ | confusion_matrix of random forest is 
+[[8534    0]
+ [   0 1104]]
+2026-12-12 18:35:08 | INFO     | __main__ | classification_report of random forest is 
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00      8534
+           1       1.00      1.00      1.00      1104
+
+    accuracy                           1.00      9638
+   macro avg       1.00      1.00      1.00      9638
+weighted avg       1.00      1.00      1.00      9638
+
+2026-12-12 18:35:08 | INFO     | __main__ | roc_auc_score of random forest is 
+1.0
+2026-12-12 18:51:17 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-12 18:51:17 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-12 18:51:17 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-12 18:51:18 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-12 18:56:51 | INFO     | __main__ | linear regression model is saved
+2026-12-12 18:57:27 | INFO     | __main__ | linear regression model is saved
+2026-12-12 18:58:58 | INFO     | __main__ | linear regression model is saved
+2026-12-12 19:10:04 | INFO     | __main__ | linear regression model is saved
+2026-12-12 19:14:06 | INFO     | __main__ | MAE of linear regression is 
+413.43937295814806
+2026-12-12 19:14:06 | INFO     | __main__ | R-squared value of logistic regression is 
+0.9381026591032308
+2026-12-12 19:27:30 | INFO     | __main__ | MAE of linear regression is 
+413.43937295814806
+2026-12-12 19:27:30 | INFO     | __main__ | R-squared value of logistic regression is 
+0.9381026591032308
+2026-12-12 19:35:33 | INFO     | __main__ | MAE of training data of linear regression is 
+408.49035285580453
+2026-12-12 19:35:33 | INFO     | __main__ | R-squared value of training data of linear regression is 
+0.9398306009047244
+2026-12-12 19:35:33 | INFO     | __main__ | MAE of test data of linear regression is 
+413.43937295814806
+2026-12-12 19:35:33 | INFO     | __main__ | R-squared value of test data of linear regression is 
+0.9381026591032308
+2026-12-12 19:48:06 | INFO     | __main__ | random forest regression model is saved
+2026-12-12 19:48:26 | INFO     | __main__ | random forest regression model is saved
+2026-12-12 19:48:31 | INFO     | __main__ | MAE of training data of random forest regression is 
+408.49035285580453
+2026-12-12 19:48:31 | INFO     | __main__ | R-squared value of training data of random forest regression is 
+0.9398306009047244
+2026-12-12 19:48:31 | INFO     | __main__ | MAE of test data of random forest regression is 
+171.4274107006986
+2026-12-12 19:48:31 | INFO     | __main__ | R-squared value of test data of random forest regression is 
+0.9827860059340222
+2026-12-12 19:50:21 | INFO     | __main__ | random forest regression model is saved
+2026-12-12 19:50:23 | INFO     | __main__ | MAE of training data of random forest regression is 
+63.321212577313474
+2026-12-12 19:50:23 | INFO     | __main__ | R-squared value of training data of random forest regression is 
+0.9398306009047244
+2026-12-12 19:50:23 | INFO     | __main__ | MAE of test data of random forest regression is 
+171.4274107006986
+2026-12-12 19:50:23 | INFO     | __main__ | R-squared value of test data of random forest regression is 
+0.9827860059340222
+2026-12-12 19:51:26 | INFO     | __main__ | MAE of training data of random forest regression is 
+63.321212577313474
+2026-12-12 19:51:26 | INFO     | __main__ | R-squared value of training data of random forest regression is 
+0.9975874936060225
+2026-12-12 19:51:26 | INFO     | __main__ | MAE of test data of random forest regression is 
+171.4274107006986
+2026-12-12 19:51:26 | INFO     | __main__ | R-squared value of test data of random forest regression is 
+0.9827860059340222
