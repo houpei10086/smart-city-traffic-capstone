@@ -1,0 +1,8 @@
+2026-12-13 17:34:45 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-13 17:34:45 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-13 17:55:38 | INFO     | __main__ | WCSS vs K.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part3_machine_learning\notebooks
+2026-12-13 18:13:31 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-13 18:13:34 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-13 18:13:45 | INFO     | __main__ | WCSS vs K.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part3_machine_learning\notebooks
+2026-12-13 18:21:22 | INFO     | __main__ | traffic_volume vs hour by cluster.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part3_machine_learning\notebooks
+2026-12-13 18:22:51 | INFO     | __main__ | traffic_volume vs hour by traffic condition.png file successfully saved to C:\Users\user\Documents\smart_city_traffic_capstone\part3_machine_learning\notebooks

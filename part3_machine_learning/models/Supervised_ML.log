@@ -216,3 +216,5 @@ weighted avg       1.00      1.00      1.00      9638
 171.4274107006986
 2026-12-12 19:51:26 | INFO     | __main__ | R-squared value of test data of random forest regression is 
 0.9827860059340222
+2026-12-12 21:27:30 | ERROR    | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-12 21:27:30 | WARNING  | Comm | No such comm: 6a929bc4-b212-401d-a3cc-5eb86f8f7734
