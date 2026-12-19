@@ -1,0 +1,13 @@
+{
+    "version": "v2",
+    "created_at": "2026-12-19T14:31:42",
+    "model_type": "Sequential",
+    "mae": 293.09735107421875,
+    "parameters": {
+        "n_neuron1": 28,
+        "n_neuron2": 28,
+        "n_epochs": 25
+    },
+    "sha256": "47c6da2c51f566d57812a30b691eb61d30c4ab852748e4a7fe5aec1a5b546236",
+    "notes": "more number of neurons and epochs"
+}

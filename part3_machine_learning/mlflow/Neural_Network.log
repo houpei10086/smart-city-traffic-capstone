@@ -1,0 +1,63 @@
+2026-12-19 10:09:58 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 10:10:58 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-19 10:12:56 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 10:13:27 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-19 10:13:38 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-19 10:13:45 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-19 10:13:47 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-19 10:30:41 | INFO     | root | Neural Network model has been built
+2026-12-19 10:32:48 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 10:32:53 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-19 10:32:56 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-19 10:32:58 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-19 10:32:59 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-19 10:33:12 | INFO     | root | Neural Network model has been built
+2026-12-19 10:46:54 | INFO     | root | MAE is 257.4219665527344
+2026-12-19 10:47:24 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 10:47:51 | WARNING  | shap | Background dataset has 38549 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=38549 when initializing the masker.
+2026-12-19 10:50:59 | INFO     | root | MAE is 122483.15625
+2026-12-19 10:51:19 | INFO     | root | MAE is 257.4219665527344
+2026-12-19 10:53:46 | WARNING  | shap | Background dataset has 38549 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=38549 when initializing the masker.
+2026-12-19 10:56:07 | WARNING  | shap | Background dataset has 38549 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=38549 when initializing the masker.
+2026-12-19 11:03:23 | WARNING  | shap | Background dataset has 38549 samples but max_samples=100. Subsampling to 100 samples for SHAP value computation. To use all samples, set max_samples=38549 when initializing the masker.
+2026-12-19 11:12:29 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 11:13:45 | INFO     | root | beeswarm_plot is saved under /content/drive/MyDrive/Colab Notebooks/
+2026-12-19 11:14:47 | INFO     | root | beeswarm_plot is saved under /content/drive/MyDrive/Colab Notebooks/
+2026-12-19 11:16:19 | INFO     | root | beeswarm_plot is saved under /content/drive/MyDrive/Colab Notebooks/
+2026-12-19 11:18:08 | INFO     | root | beeswarm_plot is saved under /content/drive/MyDrive/Colab Notebooks/
+2026-12-19 11:19:33 | INFO     | root | beeswarm_plot is saved under /content/drive/MyDrive/Colab Notebooks/
+2026-12-19 13:30:57 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 13:31:22 | INFO     | root | Model registry folder: model_registry
+2026-12-19 13:33:21 | INFO     | root | Model registry folder: /content/drive/MyDrive/Colab Notebooks/model_registry
+2026-12-19 13:37:51 | INFO     | root | Model registry folder: /content/drive/MyDrive/Colab Notebooks/model_registry
+2026-12-19 13:44:15 | INFO     | __main__ | File loaded successfully. It contains 48187 rows and 34 columns.
+2026-12-19 13:44:18 | INFO     | __main__ | Added 3 new columns: "congestion_category", "is_low_visibility", "high_risk"
+2026-12-19 13:44:20 | INFO     | __main__ | Added 1 new column: "is_holiday"
+2026-12-19 13:44:23 | INFO     | __main__ | Added 1 new column: "congestion_category_int"
+2026-12-19 13:58:56 | INFO     | root | This log is safely saved in Google Drive!
+2026-12-19 14:01:24 | INFO     | root | Neural Network model v1 has been built
+2026-12-19 14:05:59 | INFO     | root | Neural Network model v1 has been built
+2026-12-19 14:09:27 | INFO     | root | Neural Network model v1 has been built
+2026-12-19 14:10:41 | INFO     | root | Saved v1 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v1
+2026-12-19 14:14:03 | INFO     | root | Neural Network model v2 has been built
+2026-12-19 14:15:33 | INFO     | root | Saved v2 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v2
+2026-12-19 14:17:42 | INFO     | root | Neural Network model v3 has been built
+2026-12-19 14:20:36 | INFO     | root | Saved v3 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v3
+2026-12-19 14:26:11 | INFO     | root | Neural Network model v1 has been built
+2026-12-19 14:28:33 | INFO     | root | Neural Network model v1 has been built
+2026-12-19 14:29:46 | INFO     | root | Saved v1 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v1
+2026-12-19 14:29:56 | INFO     | root | Neural Network model v2 has been built
+2026-12-19 14:31:42 | INFO     | root | Saved v2 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v2
+2026-12-19 14:37:07 | INFO     | root | Neural Network model v3 has been built
+2026-12-19 14:40:01 | INFO     | root | Saved v3 -> /content/drive/MyDrive/Colab Notebooks/model_registry/v3
+2026-12-19 15:08:51 | INFO     | root | registry_records as below:
+  version           created_at  model_type         mae  \
+0      v1  2026-12-19T14:29:46  Sequential  320.891846   
+1      v2  2026-12-19T14:31:42  Sequential  293.097351   
+2      v3  2026-12-19T14:40:01  Sequential  277.981384   
+
+                               notes  
+0                      Initial model  
+1  more number of neurons and epochs  
+2    further more neurons and epochs  
+2026-12-19 15:12:25 | INFO     | root | This log is safely saved in Google Drive!
